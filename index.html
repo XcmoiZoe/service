@@ -392,7 +392,7 @@
       <div class="wrap">
         <p class="kicker">Case studies</p>
         <h2>How I solved real problems for clients</h2>
-        <p class="lead cases__lead">A closer look at three recent builds: what the client needed, what I built, and what happened next.</p>
+        <p class="lead cases__lead">A closer look at four recent builds: what the client needed, what I built, and what happened next.</p>
 
         <article class="case" id="case-yesfreewifi">
           <div class="case__media">
@@ -463,6 +463,28 @@
             <div class="case__stack"><span>Next.js</span><span>React</span><span>Admin dashboard</span><span>User roles</span></div>
             <div class="project__links">
               <a href="https://youtu.be/w-XXgbsyz84" target="_blank" rel="noopener" class="link">Watch the demo →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="case case--flip" id="case-xavage">
+          <div class="case__media">
+            <div class="project__img mock" style="--b1:#0b0b0f;--b2:#a78bfa">
+              <span class="mock__browser"><span class="mock__bar"><i></i><i></i><i></i><em>xavagexociety.com</em></span><img src="img/fitting-room.svg" alt="XAVAGE virtual fitting room: live camera try-on of a shirt on a product page" loading="lazy"></span>
+            </div>
+          </div>
+          <div class="case__body">
+            <span class="tag">Shopify · AI try-on</span>
+            <h3>XAVAGE: a virtual fitting room inside a Shopify product page</h3>
+            <dl class="case__steps">
+              <div><dt>Challenge</dt><dd>XAVAGE sells streetwear online, where shoppers can't try anything on before they buy. The brand wanted customers to see a shirt on themselves right on the product page, without installing an app or leaving the store.</dd></div>
+              <div><dt>What I built</dt><dd>A "Try it on" fitting room built into the Shopify product page. It opens the shopper's camera, tracks their shoulders and body in the browser, and places the shirt on them live. Shoppers can switch colours instantly or upload a photo instead of using the camera. One tap also creates a realistic AI try-on photo in about 8 seconds.</dd></div>
+              <div><dt>Security &amp; cost control</dt><dd>The AI photos go through a small Cloudflare Worker I built. It keeps the API key secret and only accepts requests from the store. It only uses product images hosted on Shopify and limits each visitor to 5 photos a minute, so the store's AI credits stay protected.</dd></div>
+              <div><dt>Outcome</dt><dd>The fitting room is live on xavagexociety.com. The store team can turn it on or off and change its settings from the Shopify theme editor, with no code.</dd></div>
+            </dl>
+            <div class="case__stack"><span>Shopify Liquid</span><span>MediaPipe pose tracking</span><span>Canvas / WebRTC camera</span><span>Cloudflare Workers</span><span>FASHN AI</span></div>
+            <div class="project__links">
+              <a href="https://xavagexociety.com/" target="_blank" rel="noopener" class="link">Visit live site →</a>
             </div>
           </div>
         </article>
