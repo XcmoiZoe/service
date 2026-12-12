@@ -192,6 +192,33 @@
             </div>
           </article>
 
+          <article class="project" data-cat="app">
+            <button class="project__img mock" data-full="img/auto-clipper-app.png" style="--b1:#0c0a1d;--b2:#ec4899">
+              <span class="mock__browser"><span class="mock__bar"><i></i><i></i><i></i><em>Auto Clipper</em></span><img src="img/auto-clipper-app.png" alt="Auto Clipper desktop app: pick a channel, paste a video link, and see recent clip batches" loading="lazy"></span>
+            </button>
+            <div class="project__body">
+              <span class="tag">Desktop app · AI video</span>
+              <h3>Auto Clipper</h3>
+              <p>AI desktop app that turns long videos into 4–8 ready-to-post Shorts and TikToks in a few minutes.</p>
+              <div class="project__links"><a href="#case-autoclipper" class="link">Case study →</a></div>
+            </div>
+          </article>
+
+          <article class="project" data-cat="app">
+            <button class="project__img mock" data-full="img/pos-app.png" style="--b1:#0f172a;--b2:#16a34a">
+              <span class="mock__browser"><span class="mock__bar"><i></i><i></i><i></i><em>Stackclever POS</em></span><img src="img/pos-app.png" alt="Stackclever POS selling screen: item grid with stock levels and an order with a 5% discount, cash received and change" loading="lazy"></span>
+            </button>
+            <div class="project__body">
+              <span class="tag">Desktop + web app · Offline</span>
+              <h3>Stackclever POS</h3>
+              <p>Point-of-sale for small stores that works without internet: inventory, discounts, receipts and cash drawer balancing.</p>
+              <div class="project__links">
+                <a href="pos/app/" target="_blank" rel="noopener" class="link">Try the demo →</a>
+                <a href="#case-pos" class="link">Case study →</a>
+              </div>
+            </div>
+          </article>
+
           <article class="project" data-cat="web shopify">
             <button class="project__img mock" data-full="img/swell.jpg" style="--b1:#1f2a5a;--b2:#3f6b5a">
               <span class="mock__browser"><span class="mock__bar"><i></i><i></i><i></i><em>theswellscore.com</em></span><img src="img/swell.jpg" alt="The Swell Score Shopify store homepage" loading="lazy"></span>
@@ -379,7 +406,7 @@
       <div class="wrap">
         <p class="kicker">Case studies</p>
         <h2>How I solved real problems for clients</h2>
-        <p class="lead cases__lead">A closer look at four recent builds: what the client needed, what I built, and what happened next.</p>
+        <p class="lead cases__lead">A closer look at six recent builds: what the client needed, what I built, and what happened next.</p>
 
         <article class="case" id="case-yesfreewifi">
           <div class="case__media">
@@ -472,6 +499,47 @@
             <div class="case__stack"><span>Shopify Liquid</span><span>MediaPipe pose tracking</span><span>Canvas / WebRTC camera</span><span>Cloudflare Workers</span><span>FASHN AI</span></div>
             <div class="project__links">
               <a href="https://xavagexociety.com/" target="_blank" rel="noopener" class="link">Visit live site →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" id="case-autoclipper">
+          <div class="case__media">
+            <div class="project__img mock" style="--b1:#0c0a1d;--b2:#ec4899">
+              <span class="mock__browser"><span class="mock__bar"><i></i><i></i><i></i><em>Auto Clipper</em></span><img src="img/auto-clipper.svg" alt="Auto Clipper: a long video turned into three vertical Shorts with captions and an upload kit" loading="lazy"></span>
+            </div>
+          </div>
+          <div class="case__body">
+            <span class="tag">Python · AI video automation</span>
+            <h3>Auto Clipper: long videos into ready-to-post Shorts and TikToks</h3>
+            <dl class="case__steps">
+              <div><dt>Challenge</dt><dd>Channels that post streams, gameplay, live selling and reality-show content get hours of footage a week. Cutting it into short vertical clips by hand takes too long, so most of the best moments never get posted.</dd></div>
+              <div><dt>What I built</dt><dd>A Windows desktop app. You paste a YouTube link or drop in a file. Whisper transcribes the speech on the GPU in English, Tagalog or Taglish. Several Claude AI agents then read the transcript in parallel and pick the strongest self-contained moments, following each channel's own brief. Scene-change detection makes every cut land on a shot change or the end of a sentence. FFmpeg with NVENC renders 9:16 clips in three layouts (blurred background, full crop, or split screen with the facecam on top), with word-by-word captions, a 3-second hook and optional jump cuts.</dd></div>
+              <div><dt>Automation</dt><dd>Each client has its own inbox, brief, layout and clip lengths. The app runs every hour on its own and refreshes trending slang once a day so titles stay current. Every clip comes with an SEO title, description, tags, TikTok caption and thumbnail. A scheduler plans 2 uploads a day and can schedule them on YouTube through the YouTube Data API.</dd></div>
+              <div><dt>Outcome</dt><dd>One long video becomes 4–8 ready-to-post Shorts in a few minutes, with no manual editing. It's already in use on gaming channels (Minecraft, Roblox) and fan-edit channels.</dd></div>
+            </dl>
+            <div class="case__stack"><span>Python</span><span>Claude API</span><span>OpenAI Whisper</span><span>FFmpeg / NVENC</span><span>YouTube Data API</span><span>Tkinter + PyInstaller</span></div>
+          </div>
+        </article>
+
+        <article class="case case--flip" id="case-pos">
+          <div class="case__media">
+            <div class="project__img mock" style="--b1:#0f172a;--b2:#16a34a">
+              <span class="mock__browser"><span class="mock__bar"><i></i><i></i><i></i><em>Stackclever POS</em></span><img src="img/pos-drawer.png" alt="Stackclever POS cash drawer: opening cash, net sales, cash out and expected closing balance, with counted cash showing a short amount" loading="lazy"></span>
+            </div>
+          </div>
+          <div class="case__body">
+            <span class="tag">Windows app + web app · Offline-first</span>
+            <h3>Stackclever POS: a cash register for small stores that works without internet</h3>
+            <dl class="case__steps">
+              <div><dt>Challenge</dt><dd>Sari-sari stores and small shops still track sales in a notebook. Most POS apps need steady internet and charge a monthly fee, so owners never know exactly how much cash should be in the drawer at closing.</dd></div>
+              <div><dt>What I built</dt><dd>A point-of-sale app that installs on Windows as a normal .exe and also runs in the browser. The owner enters opening cash, taps items to sell (barcode scanners work too), adds a peso or percent discount before finishing the sale, and prints or saves a receipt as PDF. Stock goes down automatically with every sale, with low-stock warnings. At closing, the app works out the expected cash from opening cash, sales and expenses, then shows if the drawer is over or short.</dd></div>
+              <div><dt>Offline &amp; data safety</dt><dd>Everything is saved on the store's own computer, so it keeps working when the internet is down. Saves are written in a way that can't leave a half-written file, there's an automatic daily backup copy, and owners can download and restore a backup in one click.</dd></div>
+              <div><dt>Outcome</dt><dd>A simple POS small stores can buy once, with no monthly fee, plus direct support from me when they have a question.</dd></div>
+            </dl>
+            <div class="case__stack"><span>JavaScript</span><span>Electron</span><span>PWA / Service Worker</span><span>Offline-first storage</span><span>PDF receipts</span></div>
+            <div class="project__links">
+              <a href="pos/app/" target="_blank" rel="noopener" class="link">Try the demo →</a>
             </div>
           </div>
         </article>
