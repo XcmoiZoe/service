@@ -14,8 +14,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="img/4.png">
-  <link rel="stylesheet" href="css/style.css?v=14">
+  <link rel="preload" as="image" href="img/ariv.jpg">
+  <link rel="stylesheet" href="css/style.css?v=15">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -30,6 +30,7 @@
   </script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
   <header class="nav" id="top">
     <div class="wrap nav__inner">
@@ -38,17 +39,19 @@
         <span></span><span></span>
       </button>
       <nav class="nav__links">
+        <a href="#services">Services</a>
         <a href="#work">Work</a>
         <a href="#samples">Samples</a>
-        <a href="#services">Services</a>
         <a href="#case-studies">Case studies</a>
+        <a href="#process">How it works</a>
+        <a href="#about">About</a>
         <a href="#faq">FAQ</a>
         <a href="#contact" class="btn btn--sm">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <!-- Hero -->
     <section class="hero">
       <div class="wrap hero__grid">
@@ -69,8 +72,8 @@
 
         <div class="hero__visual" aria-hidden="true">
           <div class="browser">
-            <div class="browser__bar"><i></i><i></i><i></i><span>mvsantiagomedical.com</span></div>
-            <img src="img/4.png" alt="" width="1200" height="900">
+            <div class="browser__bar"><i></i><i></i><i></i><span>arivcarrental.com</span></div>
+            <img src="img/ariv.jpg" alt="" width="1200" height="900">
           </div>
           <div class="browser browser--back">
             <div class="browser__bar"><i></i><i></i><i></i></div>
@@ -94,14 +97,55 @@
       </div>
     </section>
 
+    <!-- Services -->
+    <section class="section section--alt" id="services">
+      <div class="wrap">
+        <h2>What I do</h2>
+        <p class="lead">Pick what you need. Clicking a card takes you to the form with that service already ticked.</p>
+        <div class="cards">
+          <a href="#contact" class="card" data-service="Website (WordPress / custom)">
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            <h3>Websites</h3>
+            <p>WordPress, Elementor or custom code. Built for phones first, with contact forms and booking where you need them.</p>
+            <span class="card__go">Ask about this</span>
+          </a>
+          <a href="#contact" class="card" data-service="Shopify store">
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+            <h3>Shopify stores</h3>
+            <p>Store setup, theme design, product pages, payments and shipping.</p>
+            <span class="card__go">Ask about this</span>
+          </a>
+          <a href="#contact" class="card" data-service="SEO">
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+            <h3>SEO</h3>
+            <p>Technical fixes, keyword research and content so people can find you on Google.</p>
+            <span class="card__go">Ask about this</span>
+          </a>
+          <a href="#contact" class="card" data-service="UI/UX design">
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            <h3>UI/UX &amp; automation</h3>
+            <p>Figma designs for web and mobile apps, and N8N automations for repetitive tasks.</p>
+            <span class="card__go">Ask about this</span>
+          </a>
+          <a href="#contact" class="card" data-service="Graphic design">
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg>
+            <h3>Graphic design &amp; social media</h3>
+            <p>Logos, posters and social media posts made in Adobe Illustrator, plus help running your pages.</p>
+            <span class="card__go">Ask about this</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <!-- Work -->
     <section class="section" id="work">
       <div class="wrap">
         <div class="work__head">
           <div>
             <h2>Recent work</h2>
+            <p class="lead">Tap a screenshot to see it bigger, or filter by type.</p>
           </div>
-          <div class="filters" role="tablist">
+          <div class="filters" role="group" aria-label="Filter projects">
             <button class="filter is-active" data-filter="all">All</button>
             <button class="filter" data-filter="app">Apps</button>
             <button class="filter" data-filter="shopify">Shopify</button>
@@ -391,10 +435,18 @@
     </section>
 
     <!-- Case studies -->
-    <section class="section section--alt" id="case-studies">
+    <section class="section" id="case-studies">
       <div class="wrap">
         <h2>Case studies</h2>
         <p class="lead cases__lead">Six projects in more detail: what the client needed, what I built and how it turned out.</p>
+        <nav class="jump" aria-label="Case studies">
+          <a href="#case-yesfreewifi">YES! Free WiFi</a>
+          <a href="#case-ariv">Ariv Car Rental</a>
+          <a href="#case-doorads">DoorAds</a>
+          <a href="#case-xavage">XAVAGE</a>
+          <a href="#case-autoclipper">Auto Clipper</a>
+          <a href="#case-pos">Offline POS</a>
+        </nav>
 
         <article class="case" id="case-yesfreewifi">
           <div class="case__media">
@@ -411,8 +463,13 @@
             <h3>YES! Free WiFi ad network</h3>
             <dl class="case__steps">
               <div><dt>Challenge</dt><dd>Artbi Global runs free public Wi-Fi hotspots and needed a way to earn from them. They wanted to show advertisers' ads on the Wi-Fi login page, keep users coming back, and track how every campaign performs.</dd></div>
-              <div><dt>What I built</dt><dd>A Flutter app on Google Play where users log in, earn reward points and spin a daily roulette. A web dashboard for the team to manage access points, ad campaigns, locations and reports, with a live preview of every ad.</dd></div>
             </dl>
+            <details class="case__more">
+              <summary>How I built it</summary>
+              <dl class="case__steps">
+                <div><dt>What I built</dt><dd>A Flutter app on Google Play where users log in, earn reward points and spin a daily roulette. A web dashboard for the team to manage access points, ad campaigns, locations and reports, with a live preview of every ad.</dd></div>
+              </dl>
+            </details>
             <ul class="case__stats" aria-label="Results, November 1–15, 2026">
               <li><b>10,127</b><span>ad impressions</span></li>
               <li><b>8,045</b><span>connected users</span></li>
@@ -438,9 +495,14 @@
             <h3>Ariv Car Rental booking site</h3>
             <dl class="case__steps">
               <div><dt>Challenge</dt><dd>Ariv needed a professional online home where customers could browse vehicles, see driver options and book without calling back and forth.</dd></div>
-              <div><dt>What I built</dt><dd>A fast Next.js website with vehicle and driver pages, FAQs and a clear "Book Now" button on every screen. It works well on mobile, which is where most rental customers search.</dd></div>
               <div><dt>Outcome</dt><dd>The site is live at arivcarrental.com and gives Ariv a direct booking channel it owns.</dd></div>
             </dl>
+            <details class="case__more">
+              <summary>How I built it</summary>
+              <dl class="case__steps">
+                <div><dt>What I built</dt><dd>A fast Next.js website with vehicle and driver pages, FAQs and a clear "Book Now" button on every screen. It works well on mobile, which is where most rental customers search.</dd></div>
+              </dl>
+            </details>
             <div class="case__stack"><span>Next.js</span><span>React</span><span>Responsive design</span><span>SEO</span></div>
             <div class="project__links">
               <a href="https://arivcarrental.com/" target="_blank" rel="noopener" class="link">Visit live site</a>
@@ -459,9 +521,14 @@
             <h3>DoorAds staff and drop-off tracker</h3>
             <dl class="case__steps">
               <div><dt>Challenge</dt><dd>A door hanger advertising team was tracking staff, files and daily drop-offs by hand, so managers couldn't see what was done on any given day.</dd></div>
-              <div><dt>What I built</dt><dd>A mobile-friendly Next.js web app with an admin home showing total staff, files created and door hangers dropped off today. Admins can create staff accounts and drill into each number.</dd></div>
               <div><dt>Outcome</dt><dd>One place to see the team's daily progress, from any phone.</dd></div>
             </dl>
+            <details class="case__more">
+              <summary>How I built it</summary>
+              <dl class="case__steps">
+                <div><dt>What I built</dt><dd>A mobile-friendly Next.js web app with an admin home showing total staff, files created and door hangers dropped off today. Admins can create staff accounts and drill into each number.</dd></div>
+              </dl>
+            </details>
             <div class="case__stack"><span>Next.js</span><span>React</span><span>Admin dashboard</span><span>User roles</span></div>
             <div class="project__links">
               <a href="https://youtu.be/w-XXgbsyz84" target="_blank" rel="noopener" class="link">Watch the demo</a>
@@ -480,10 +547,15 @@
             <h3>XAVAGE virtual fitting room</h3>
             <dl class="case__steps">
               <div><dt>Challenge</dt><dd>XAVAGE sells streetwear online, where shoppers can't try anything on before they buy. The brand wanted customers to see a shirt on themselves right on the product page, without installing an app or leaving the store.</dd></div>
-              <div><dt>What I built</dt><dd>A "Try it on" fitting room built into the Shopify product page. It opens the shopper's camera, tracks their shoulders and body in the browser, and places the shirt on them live. Shoppers can switch colours instantly or upload a photo instead of using the camera. One tap also creates a realistic AI try-on photo in about 8 seconds.</dd></div>
-              <div><dt>Security &amp; cost control</dt><dd>The AI photos go through a small Cloudflare Worker I built. It keeps the API key secret and only accepts requests from the store. It only uses product images hosted on Shopify and limits each visitor to 5 photos a minute, so the store's AI credits stay protected.</dd></div>
               <div><dt>Outcome</dt><dd>The fitting room is live on xavagexociety.com. The store team can turn it on or off and change its settings from the Shopify theme editor, with no code.</dd></div>
             </dl>
+            <details class="case__more">
+              <summary>How I built it</summary>
+              <dl class="case__steps">
+                <div><dt>What I built</dt><dd>A "Try it on" fitting room built into the Shopify product page. It opens the shopper's camera, tracks their shoulders and body in the browser, and places the shirt on them live. Shoppers can switch colours instantly or upload a photo instead of using the camera. One tap also creates a realistic AI try-on photo in about 8 seconds.</dd></div>
+                <div><dt>Security &amp; cost control</dt><dd>The AI photos go through a small Cloudflare Worker I built. It keeps the API key secret and only accepts requests from the store. It only uses product images hosted on Shopify and limits each visitor to 5 photos a minute, so the store's AI credits stay protected.</dd></div>
+              </dl>
+            </details>
             <div class="case__stack"><span>Shopify Liquid</span><span>MediaPipe pose tracking</span><span>Canvas / WebRTC camera</span><span>Cloudflare Workers</span><span>FASHN AI</span></div>
             <div class="project__links">
               <a href="https://xavagexociety.com/" target="_blank" rel="noopener" class="link">Visit live site</a>
@@ -502,10 +574,15 @@
             <h3>Auto Clipper</h3>
             <dl class="case__steps">
               <div><dt>Challenge</dt><dd>Channels that post streams, gameplay, live selling and reality-show content get hours of footage a week. Cutting it into short vertical clips by hand takes too long, so most of the best moments never get posted.</dd></div>
-              <div><dt>What I built</dt><dd>A Windows desktop app. You paste a YouTube link or drop in a file. Whisper transcribes the speech on the GPU in English, Tagalog or Taglish. Several Claude AI agents then read the transcript in parallel and pick the strongest self-contained moments, following each channel's own brief. Scene-change detection makes every cut land on a shot change or the end of a sentence. FFmpeg with NVENC renders 9:16 clips in three layouts (blurred background, full crop, or split screen with the facecam on top), with word-by-word captions, a 3-second hook and optional jump cuts.</dd></div>
-              <div><dt>Automation</dt><dd>Each client has its own inbox, brief, layout and clip lengths. The app runs every hour on its own and refreshes trending slang once a day so titles stay current. Every clip comes with an SEO title, description, tags, TikTok caption and thumbnail. A scheduler plans 2 uploads a day and can schedule them on YouTube through the YouTube Data API.</dd></div>
               <div><dt>Outcome</dt><dd>One long video becomes 4–8 ready-to-post Shorts in a few minutes, with no manual editing. It's already in use on gaming channels (Minecraft, Roblox) and fan-edit channels.</dd></div>
             </dl>
+            <details class="case__more">
+              <summary>How I built it</summary>
+              <dl class="case__steps">
+                <div><dt>What I built</dt><dd>A Windows desktop app. You paste a YouTube link or drop in a file. Whisper transcribes the speech on the GPU in English, Tagalog or Taglish. Several Claude AI agents then read the transcript in parallel and pick the strongest self-contained moments, following each channel's own brief. Scene-change detection makes every cut land on a shot change or the end of a sentence. FFmpeg with NVENC renders 9:16 clips in three layouts (blurred background, full crop, or split screen with the facecam on top), with word-by-word captions, a 3-second hook and optional jump cuts.</dd></div>
+                <div><dt>Automation</dt><dd>Each client has its own inbox, brief, layout and clip lengths. The app runs every hour on its own and refreshes trending slang once a day so titles stay current. Every clip comes with an SEO title, description, tags, TikTok caption and thumbnail. A scheduler plans 2 uploads a day and can schedule them on YouTube through the YouTube Data API.</dd></div>
+              </dl>
+            </details>
             <div class="case__stack"><span>Python</span><span>Claude API</span><span>OpenAI Whisper</span><span>FFmpeg / NVENC</span><span>YouTube Data API</span><span>Tkinter + PyInstaller</span></div>
           </div>
         </article>
@@ -521,10 +598,15 @@
             <h3>Offline POS for small stores</h3>
             <dl class="case__steps">
               <div><dt>Challenge</dt><dd>Sari-sari stores and small shops still track sales in a notebook. Most POS apps need steady internet and charge a monthly fee, so owners never know exactly how much cash should be in the drawer at closing.</dd></div>
-              <div><dt>What I built</dt><dd>A point-of-sale app that installs on Windows as a normal .exe and also runs in the browser. The owner enters opening cash, taps items to sell (barcode scanners work too), adds a peso or percent discount before finishing the sale, and prints or saves a receipt as PDF. Stock goes down automatically with every sale, with low-stock warnings. At closing, the app works out the expected cash from opening cash, sales and expenses, then shows if the drawer is over or short.</dd></div>
-              <div><dt>Offline &amp; data safety</dt><dd>Everything is saved on the store's own computer, so it keeps working when the internet is down. Saves are written in a way that can't leave a half-written file, there's an automatic daily backup copy, and owners can download and restore a backup in one click.</dd></div>
               <div><dt>Outcome</dt><dd>A simple POS small stores can buy once, with no monthly fee, plus direct support from me when they have a question.</dd></div>
             </dl>
+            <details class="case__more">
+              <summary>How I built it</summary>
+              <dl class="case__steps">
+                <div><dt>What I built</dt><dd>A point-of-sale app that installs on Windows as a normal .exe and also runs in the browser. The owner enters opening cash, taps items to sell (barcode scanners work too), adds a peso or percent discount before finishing the sale, and prints or saves a receipt as PDF. Stock goes down automatically with every sale, with low-stock warnings. At closing, the app works out the expected cash from opening cash, sales and expenses, then shows if the drawer is over or short.</dd></div>
+                <div><dt>Offline &amp; data safety</dt><dd>Everything is saved on the store's own computer, so it keeps working when the internet is down. Saves are written in a way that can't leave a half-written file, there's an automatic daily backup copy, and owners can download and restore a backup in one click.</dd></div>
+              </dl>
+            </details>
             <div class="case__stack"><span>JavaScript</span><span>Electron</span><span>PWA / Service Worker</span><span>Offline-first storage</span><span>PDF receipts</span></div>
             <div class="project__links">
               <a href="pos/app/" target="_blank" rel="noopener" class="link">Try the demo</a>
@@ -542,42 +624,22 @@
       </div>
     </section>
 
-    <!-- Services -->
-    <section class="section" id="services">
+    <!-- Process -->
+    <section class="section section--alt" id="process">
       <div class="wrap">
-        <h2>What I do</h2>
-        <div class="cards">
-          <a href="#contact" class="card" data-service="Website (WordPress / custom)">
-            <h3>Websites</h3>
-            <p>WordPress, Elementor or custom code. Built for phones first, with contact forms and booking where you need them.</p>
-            <span class="card__go">Ask about this</span>
-          </a>
-          <a href="#contact" class="card" data-service="Shopify store">
-            <h3>Shopify stores</h3>
-            <p>Store setup, theme design, product pages, payments and shipping.</p>
-            <span class="card__go">Ask about this</span>
-          </a>
-          <a href="#contact" class="card" data-service="SEO">
-            <h3>SEO</h3>
-            <p>Technical fixes, keyword research and content so people can find you on Google.</p>
-            <span class="card__go">Ask about this</span>
-          </a>
-          <a href="#contact" class="card" data-service="UI/UX design">
-            <h3>UI/UX &amp; automation</h3>
-            <p>Figma designs for web and mobile apps, and N8N automations for repetitive tasks.</p>
-            <span class="card__go">Ask about this</span>
-          </a>
-          <a href="#contact" class="card" data-service="Graphic design">
-            <h3>Graphic design &amp; social media</h3>
-            <p>Logos, posters and social media posts made in Adobe Illustrator, plus help running your pages.</p>
-            <span class="card__go">Ask about this</span>
-          </a>
-        </div>
+        <h2>How a project goes</h2>
+        <p class="lead">Four steps from your first message to a live site. You always know what happens next.</p>
+        <ol class="process">
+          <li><b>1</b><h3>We talk</h3><p>You tell me about your business and what the site needs to do.</p></li>
+          <li><b>2</b><h3>Fixed quote</h3><p>You get a clear price and timeline before any work starts.</p></li>
+          <li><b>3</b><h3>Design &amp; build</h3><p>You see progress along the way and can request changes.</p></li>
+          <li><b>4</b><h3>Launch &amp; support</h3><p>We go live, I train you to update it, and I'm here after launch.</p></li>
+        </ol>
       </div>
     </section>
 
     <!-- Why -->
-    <section class="section section--alt" id="about">
+    <section class="section" id="about">
       <div class="wrap why">
         <div class="why__intro">
           <h2>You deal with me directly</h2>
@@ -593,21 +655,8 @@
       </div>
     </section>
 
-    <!-- Process -->
-    <section class="section" id="process">
-      <div class="wrap">
-        <h2>How a project goes</h2>
-        <ol class="process">
-          <li><b>1</b><h3>We talk</h3><p>You tell me about your business and what the site needs to do.</p></li>
-          <li><b>2</b><h3>Fixed quote</h3><p>You get a clear price and timeline before any work starts.</p></li>
-          <li><b>3</b><h3>Design &amp; build</h3><p>You see progress along the way and can request changes.</p></li>
-          <li><b>4</b><h3>Launch &amp; support</h3><p>We go live, I train you to update it, and I'm here after launch.</p></li>
-        </ol>
-      </div>
-    </section>
-
     <!-- Experience -->
-    <section class="section" id="experience">
+    <section class="section section--alt" id="experience">
       <div class="wrap exp">
         <div>
           <p class="kicker">Skills</p>
@@ -632,7 +681,7 @@
     </section>
 
     <!-- FAQ -->
-    <section class="section section--alt" id="faq">
+    <section class="section" id="faq">
       <div class="wrap faq">
         <div>
           <h2>Common questions</h2>
@@ -755,6 +804,7 @@
         </form>
       </div>
     </section>
+
   </main>
 
   <footer class="footer">
@@ -768,6 +818,7 @@
     </div>
   </footer>
 
+  <a href="#top" class="to-top" id="to-top" aria-label="Back to top"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg></a>
   <!-- Sticky mobile CTA -->
   <div class="sticky-cta" id="sticky-cta">
     <a href="https://www.messenger.com/t/168737504976524" target="_blank" rel="noopener" class="btn btn--ghost btn--sm">Chat</a>
@@ -779,6 +830,6 @@
     <img src="" alt="">
   </dialog>
 
-  <script src="js/main.js?v=7" defer></script>
+  <script src="js/main.js?v=8" defer></script>
 </body>
 </html>

@@ -46,7 +46,7 @@
   });
 
   // Reveal on scroll
-  var items = document.querySelectorAll('.section h2, .card, .plan, .addon, .project, .why__item, .process li, .faq details, .case, .cta-band, .timeline li, .contact__box');
+  var items = document.querySelectorAll('.section h2, .card, .project, .why__item, .process li, .faq details, .case, .cta-band, .timeline li, .contact__box');
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
@@ -176,4 +176,20 @@
   }
 
   document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Highlight the menu link for the section on screen, show back-to-top
+  var links = {};
+  document.querySelectorAll('.nav__links a[href^="#"]:not(.btn)').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+  var toTop = document.getElementById('to-top');
+  var spy = function () {
+    var y = window.scrollY + 120, current = null;
+    Object.keys(links).forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el && el.offsetTop <= y) current = id;
+    });
+    Object.keys(links).forEach(function (id) { links[id].classList.toggle('is-current', id === current); });
+    if (toTop) toTop.classList.toggle('is-visible', window.scrollY > 900);
+  };
+  window.addEventListener('scroll', spy, { passive: true });
+  spy();
 })();
